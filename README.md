@@ -30,7 +30,10 @@ Accounts, research, forms, code, reminders, and web tasks
 
 
   
-<img height="500" alt="image" src="https://github.com/user-attachments/assets/66fa28ed-9ad4-4d97-8ca1-8a1d1c56254e" />
+
+
+<img width="1000" alt="2026_12_14_19_00_43_screenshot" src="https://github.com/user-attachments/assets/000658e0-bebd-4a77-8f49-7efd9a95bb1c" />
+
 
 </div>
 
