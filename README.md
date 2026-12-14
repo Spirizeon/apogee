@@ -1,12 +1,18 @@
-# Apogee
+<div align="center">
 
-Apogee is a cloud-native harness for handling everything in personal life — managing accounts, tracking emails and reminders — from the comfort of the user's chat.
+# apogee
 
-**Alpha** is Discord-only.
+### Cloud-native harness for personal life, from chat
 
-![Apogee on Google Cloud](docs/architecture.png)
+Managing accounts, tracking emails and reminders — from the comfort of the user's chat.
 
-One GCP bill, one IAM model, per-user isolation. No payments, no Exa.
+Alpha is Discord-only.
+
+</div>
+
+---
+
+<img width="1907" alt="Apogee on Google Cloud" src="docs/architecture.png" />
 
 ## Deploy
 
