@@ -1,0 +1,11 @@
+.git
+.terraform
+**/.venv
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+**/.env
+**/*.tfstate
+**/*.tfstate.*
+infra/.terraform
+README.md

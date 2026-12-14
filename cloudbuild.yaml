@@ -1,0 +1,31 @@
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - -f
+      - docker/bot.Dockerfile
+      - -t
+      - ${_AR}/bot:${_TAG}
+      - -t
+      - ${_AR}/bot:latest
+      - .
+  - name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - -f
+      - docker/worker.Dockerfile
+      - -t
+      - ${_AR}/worker:${_TAG}
+      - -t
+      - ${_AR}/worker:latest
+      - .
+images:
+  - ${_AR}/bot:${_TAG}
+  - ${_AR}/bot:latest
+  - ${_AR}/worker:${_TAG}
+  - ${_AR}/worker:latest
+substitutions:
+  _AR: asia-south1-docker.pkg.dev/${PROJECT_ID}/apogee
+  _TAG: latest
+options:
+  logging: CLOUD_LOGGING_ONLY
